@@ -20,7 +20,7 @@ El estilo sigue la referencia **Vercel** de [styles.refero.design](https://style
 ## Editar
 
 - **Texto:** cada bloque viene dos veces, una con `lang="es"` y otra con `lang="en"`. Cambia los dos.
-- **Capturas:** las de MultiVentas y Alfabetizar es fácil son un recuadro ilustrativo (`.mock`). Para poner una real, guarda la imagen en `assets/img/` (WebP, ~1200 px de ancho) y cambia el bloque `.mock` por un `<img>`.
+- **Capturas:** van en `assets/img/` en WebP de ~1200 px de ancho. MultiVentas usa una de las capturas del sitio del repo `POS` (`sitio/img/venta.webp`); Alfabetizar es fácil, la portada de la tienda; DigitalInvitation, tres diseños renderizados con datos de ejemplo.
 - **Probar en local:** `python -m http.server` en esta carpeta y abre `http://localhost:8000`.
 
 ## Publicar

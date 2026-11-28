@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Jaime Mahe — Ingeniero en Software</title>
-    <meta name="description" content="Portafolio de Jaime Mahe, Ingeniero en Software full-stack (.NET, React, TypeScript). Productos propios en producción: DigitalInvitation, MultiVentas POS y Alfabetizar es fácil.">
+    <meta name="description" content="Portafolio de Jaime Mahe, Ingeniero en Software full-stack (.NET, React, TypeScript). Productos propios en producción: MultiVentas POS, DigitalInvitation y Alfabetizar es fácil.">
     <meta name="author" content="Jaime Mahe">
     <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
@@ -93,10 +93,10 @@ jaime-mahe · full-stack · Navojoa, MX
 <span class="p">$</span> stack
 C#  ASP.NET Core  React  TypeScript  SQL Server
 <span class="p">$</span> ls <span lang="es">proyectos/</span><span lang="en">projects/</span>
-digitalinvitation  multiventas-pos  alfabetizar
+multiventas-pos  digitalinvitation  alfabetizar
 <span class="p">$</span> status --prod
-<span class="ok">✓</span> digitalinvitation.com.mx  <span lang="es">en línea</span><span lang="en">online</span>
 <span class="ok">✓</span> multiventaspos.com.mx     <span lang="es">en línea</span><span lang="en">online</span>
+<span class="ok">✓</span> digitalinvitation.com.mx  <span lang="es">en línea</span><span lang="en">online</span>
 <span class="ok">✓</span> alfabetizaresfacil.com    <span lang="es">en línea</span><span lang="en">online</span></pre>
         </div>
     </section>
@@ -106,7 +106,7 @@ digitalinvitation  multiventas-pos  alfabetizar
         <ul>
             <li><strong>3</strong> <span lang="es">productos en producción</span><span lang="en">products in production</span></li>
             <li><strong>2+</strong> <span lang="es">años como desarrollador</span><span lang="en">years as a developer</span></li>
-            <li><strong>ITSON</strong> <span lang="es">Ing. en Software</span><span lang="en">B.S. Software Eng.</span></li>
+            <li><strong>450+</strong> <span lang="es">pruebas automatizadas</span><span lang="en">automated tests</span></li>
             <li><strong><span lang="es">Remoto</span><span lang="en">Remote</span></strong> <span lang="es">disponible</span><span lang="en">available</span></li>
         </ul>
     </section>
@@ -121,8 +121,47 @@ digitalinvitation  multiventas-pos  alfabetizar
             <p class="section__intro" lang="en">Products I designed, built, and shipped outside my day job, end to end.</p>
         </header>
 
-        <!-- DigitalInvitation -->
+        <!-- MultiVentas POS -->
         <article class="card project project--featured">
+            <div class="project__body">
+                <p class="eyebrow eyebrow--muted">
+                    <span lang="es">SaaS · Producto propio · 3 repositorios</span>
+                    <span lang="en">SaaS · Own product · 3 repositories</span>
+                </p>
+                <h3>MultiVentas POS</h3>
+                <p lang="es">Punto de venta para tiendas de mostrador (abarrotes, papelería, ferretería, boutique). Cada negocio entra por su propio subdominio, con su propia base de datos, y puede seguir vendiendo aunque se vaya el internet.</p>
+                <p lang="en">Point of sale for retail counters (grocery, stationery, hardware, boutiques). Each business gets its own subdomain and database, and keeps selling even when the internet goes down.</p>
+                <ul class="checks" lang="es">
+                    <li>Frontend en React 19 y TypeScript con modo sin conexión: Service Worker e IndexedDB guardan las ventas y las sincronizan al volver la red.</li>
+                    <li>Dos APIs en .NET 10: negocio y autenticación (ASP.NET Identity, JWT de 15 min con token de renovación rotativo en cookie HttpOnly, límite de intentos y roles configurables).</li>
+                    <li>Facturación electrónica CFDI 4.0: a cliente, a público en general, global, retención RESICO, notas de crédito y cancelaciones.</li>
+                    <li>Ventas, compras y devoluciones calculadas en el servidor dentro de transacciones, con control de concurrencia para que dos cajas no vendan la misma pieza.</li>
+                    <li>310+ pruebas automatizadas (xUnit, WebApplicationFactory, SQLite en memoria) y CI en GitHub Actions.</li>
+                    <li>Despliegue multi-negocio en VPS con scripts de PowerShell: alta de negocios, migraciones y respaldos diarios fuera del servidor.</li>
+                </ul>
+                <ul class="checks" lang="en">
+                    <li>React 19 + TypeScript frontend with offline mode: a Service Worker and IndexedDB store sales and sync them when the connection returns.</li>
+                    <li>Two .NET 10 APIs: business and authentication (ASP.NET Identity, 15-minute JWTs with rotating refresh tokens in an HttpOnly cookie, rate limiting, and configurable roles).</li>
+                    <li>Mexican e-invoicing (CFDI 4.0): per customer, general public, monthly global invoice, RESICO withholding, credit notes, and cancellations.</li>
+                    <li>Sales, purchases, and returns computed server-side inside transactions, with concurrency control so two registers can't sell the same item.</li>
+                    <li>310+ automated tests (xUnit, WebApplicationFactory, in-memory SQLite) and CI on GitHub Actions.</li>
+                    <li>Multi-tenant deployment on a VPS with PowerShell scripts: tenant onboarding, migrations, and daily off-site backups.</li>
+                </ul>
+                <p class="stack">React 19 · TypeScript · Vite · .NET 10 · ASP.NET Core · EF Core · SQL Server · ASP.NET Identity · JWT · CFDI 4.0 · xUnit · GitHub Actions · IIS · Cloudflare</p>
+                <a class="more" href="https://multiventaspos.com.mx/" target="_blank" rel="noopener">
+                    multiventaspos.com.mx <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </a>
+            </div>
+            <div class="project__visual project__visual--shot">
+                <div class="frame">
+                    <div class="frame__bar"><i></i><i></i><i></i><span>tienda.multiventaspos.com.mx</span></div>
+                    <img src="assets/img/multiventas-venta.webp" width="1200" height="716" alt="Pantalla de venta de MultiVentas: productos sugeridos, ticket con artículos y botón de cobrar" loading="lazy">
+                </div>
+            </div>
+        </article>
+
+        <!-- DigitalInvitation -->
+        <article class="card project project--featured project--flip">
             <div class="project__body">
                 <p class="eyebrow eyebrow--muted">
                     <span lang="es">Plataforma web · Producto propio</span>
@@ -136,14 +175,14 @@ digitalinvitation  multiventas-pos  alfabetizar
                     <li>Panel administrativo: invitaciones, invitados, cotizaciones en PDF y códigos QR.</li>
                     <li>Sistema de diseños intercambiables con su propio SDK en JavaScript.</li>
                     <li>VPS Windows Server con IIS detrás de Cloudflare, archivos en R2 y respaldos diarios.</li>
-                    <li>ASP.NET Identity y Content Security Policy estricta.</li>
+                    <li>ASP.NET Identity, Content Security Policy estricta y 140+ pruebas automatizadas.</li>
                 </ul>
                 <ul class="checks" lang="en">
                     <li>Layered architecture and REST API on ASP.NET Core 10 with EF Core and SQL Server.</li>
                     <li>Admin panel: invitations, guests, PDF quotes, and QR codes.</li>
                     <li>Swappable design system with its own JavaScript SDK.</li>
                     <li>Windows Server VPS with IIS behind Cloudflare, R2 file storage, and daily backups.</li>
-                    <li>ASP.NET Identity and a strict Content Security Policy.</li>
+                    <li>ASP.NET Identity, a strict Content Security Policy, and 140+ automated tests.</li>
                 </ul>
                 <p class="stack">C# · ASP.NET Core 10 · EF Core · SQL Server · JavaScript · QuestPDF · Cloudflare R2 · IIS · xUnit</p>
                 <a class="more" href="https://digitalinvitation.com.mx/" target="_blank" rel="noopener">
@@ -157,64 +196,36 @@ digitalinvitation  multiventas-pos  alfabetizar
             </div>
         </article>
 
-        <div class="grid-2">
-            <!-- MultiVentas POS. Para usar una captura real: assets/img/multiventas.webp en lugar del bloque .mock -->
-            <article class="card project">
-                <div class="project__visual">
-                    <div class="mock" aria-hidden="true">
-                        <div class="mock__bar"><i></i><i></i><i></i><span>multiventaspos.com.mx</span></div>
-                        <div class="mock__pos">
-                            <div class="mock__rows">
-                                <p><span>SKU-0142 · Refresco 600 ml</span><b>2 × $18.00</b></p>
-                                <p><span>SKU-0388 · Pan dulce</span><b>4 × $9.50</b></p>
-                                <p><span>SKU-0910 · Café molido 250 g</span><b>1 × $64.00</b></p>
-                            </div>
-                            <div class="mock__total"><span>Total</span><b>$138.00</b></div>
-                        </div>
-                    </div>
+        <!-- Alfabetizar es fácil -->
+        <article class="card project project--featured">
+            <div class="project__body">
+                <p class="eyebrow eyebrow--muted">
+                    <span lang="es">E-commerce · Freelance</span>
+                    <span lang="en">E-commerce · Freelance</span>
+                </p>
+                <h3>Alfabetizar es fácil</h3>
+                <p lang="es">Tienda en línea de material didáctico para maestras de preescolar, hecha para una clienta que se dedica a vender ese material.</p>
+                <p lang="en">Online store selling teaching materials to preschool teachers, built for a client who runs that business.</p>
+                <ul class="checks" lang="es">
+                    <li>Configuración completa de la tienda en Shopify.</li>
+                    <li>Vistas propias del tema en Liquid, HTML, CSS y JavaScript.</li>
+                </ul>
+                <ul class="checks" lang="en">
+                    <li>Set up the entire Shopify store.</li>
+                    <li>Custom theme views in Liquid, HTML, CSS, and JavaScript.</li>
+                </ul>
+                <p class="stack">Shopify · Liquid · HTML · CSS · JavaScript</p>
+                <a class="more" href="https://alfabetizaresfacil.com/" target="_blank" rel="noopener">
+                    alfabetizaresfacil.com <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </a>
+            </div>
+            <div class="project__visual project__visual--shot">
+                <div class="frame">
+                    <div class="frame__bar"><i></i><i></i><i></i><span>alfabetizaresfacil.com</span></div>
+                    <img src="assets/img/alfabetizar-inicio.webp" width="1200" height="750" alt="Página de inicio de la tienda Alfabetizar es fácil" loading="lazy">
                 </div>
-                <div class="project__body">
-                    <p class="eyebrow eyebrow--muted">
-                        <span lang="es">Sistema web · Producto propio</span>
-                        <span lang="en">Web system · Own product</span>
-                    </p>
-                    <h3>MultiVentas POS</h3>
-                    <p lang="es">Punto de venta para negocios: ventas, inventario en tiempo real, reportes y analítica, y usuarios con roles y permisos diferenciados. Diseño y desarrollo completo, pensado para comercializarse.</p>
-                    <p lang="en">Point of sale for businesses: sales, real-time inventory, reports and analytics, and users with role-based permissions. Designed and built end to end for commercial release.</p>
-                    <p class="stack">React · TypeScript · ASP.NET Core · SQL Server</p>
-                    <a class="more" href="https://multiventaspos.com.mx/" target="_blank" rel="noopener">
-                        multiventaspos.com.mx <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
-                    </a>
-                </div>
-            </article>
-
-            <!-- Alfabetizar es fácil. Para usar una captura real: assets/img/alfabetizar.webp en lugar del bloque .mock -->
-            <article class="card project">
-                <div class="project__visual">
-                    <div class="mock" aria-hidden="true">
-                        <div class="mock__bar"><i></i><i></i><i></i><span>alfabetizaresfacil.com</span></div>
-                        <div class="mock__shop">
-                            <div><i></i><span>Abecedario</span><b>$120</b></div>
-                            <div><i></i><span>Sílabas</span><b>$95</b></div>
-                            <div><i></i><span>Lecturas</span><b>$150</b></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="project__body">
-                    <p class="eyebrow eyebrow--muted">
-                        <span lang="es">E-commerce · Freelance</span>
-                        <span lang="en">E-commerce · Freelance</span>
-                    </p>
-                    <h3>Alfabetizar es fácil</h3>
-                    <p lang="es">Tienda en línea de material didáctico para maestras de preescolar, para una clienta real. Configuré toda la tienda en Shopify y personalicé el tema con vistas propias en Liquid, HTML, CSS y JavaScript.</p>
-                    <p lang="en">Online store selling teaching materials to preschool teachers, for a real client. I set up the entire Shopify store and customized the theme with my own Liquid, HTML, CSS, and JavaScript views.</p>
-                    <p class="stack">Shopify · Liquid · HTML · CSS · JavaScript</p>
-                    <a class="more" href="https://alfabetizaresfacil.com/" target="_blank" rel="noopener">
-                        alfabetizaresfacil.com <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
-                    </a>
-                </div>
-            </article>
-        </div>
+            </div>
+        </article>
     </section>
 
     <!-- Experiencia -->
@@ -282,15 +293,17 @@ digitalinvitation  multiventas-pos  alfabetizar
         <div class="skills">
             <div class="card skill">
                 <p class="eyebrow eyebrow--muted">Backend</p>
-                <p>C#, ASP.NET Core, Entity Framework Core, REST APIs, ASP.NET Identity, xUnit</p>
+                <p>C#, .NET 10, ASP.NET Core, Entity Framework Core, REST APIs, ASP.NET Identity, JWT</p>
             </div>
             <div class="card skill">
                 <p class="eyebrow eyebrow--muted">Frontend</p>
-                <p>React, TypeScript, JavaScript, HTML, CSS, Liquid</p>
+                <p lang="es">React, TypeScript, Vite, JavaScript, HTML, CSS, Liquid, apps sin conexión (Service Worker, IndexedDB)</p>
+                <p lang="en">React, TypeScript, Vite, JavaScript, HTML, CSS, Liquid, offline-first apps (Service Worker, IndexedDB)</p>
             </div>
             <div class="card skill">
-                <p class="eyebrow eyebrow--muted"><span lang="es">Móvil</span><span lang="en">Mobile</span></p>
-                <p>.NET MAUI, XAML</p>
+                <p class="eyebrow eyebrow--muted"><span lang="es">Calidad</span><span lang="en">Quality</span></p>
+                <p lang="es">xUnit, FluentAssertions, pruebas de integración con WebApplicationFactory, CI con GitHub Actions</p>
+                <p lang="en">xUnit, FluentAssertions, integration tests with WebApplicationFactory, CI with GitHub Actions</p>
             </div>
             <div class="card skill">
                 <p class="eyebrow eyebrow--muted"><span lang="es">Datos</span><span lang="en">Data</span></p>
@@ -299,12 +312,12 @@ digitalinvitation  multiventas-pos  alfabetizar
             </div>
             <div class="card skill">
                 <p class="eyebrow eyebrow--muted"><span lang="es">Infraestructura</span><span lang="en">Infrastructure</span></p>
-                <p>Windows Server, IIS, Cloudflare (DNS, CDN, R2), Shopify</p>
+                <p>Windows Server, IIS, PowerShell, Cloudflare (DNS, CDN, R2), Shopify</p>
             </div>
             <div class="card skill">
-                <p class="eyebrow eyebrow--muted"><span lang="es">Forma de trabajo</span><span lang="en">Ways of working</span></p>
-                <p lang="es">Git/GitHub, Scrum, UI/UX, trabajo remoto y comunicación asíncrona</p>
-                <p lang="en">Git/GitHub, Scrum, UI/UX, remote work and async communication</p>
+                <p class="eyebrow eyebrow--muted"><span lang="es">Móvil y equipo</span><span lang="en">Mobile and teamwork</span></p>
+                <p lang="es">.NET MAUI y XAML (móvil), Git/GitHub, Scrum, UI/UX, trabajo remoto</p>
+                <p lang="en">.NET MAUI and XAML (mobile), Git/GitHub, Scrum, UI/UX, remote work</p>
             </div>
         </div>
 

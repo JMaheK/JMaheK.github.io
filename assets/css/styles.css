@@ -228,11 +228,22 @@ h1, h2, h3 { font-weight: 450; color: var(--text); }
 .dash li::before { content: "—"; position: absolute; left: 0; color: var(--faint); }
 
 .project__visual { background: var(--tone); border-bottom: 1px solid var(--hairline); }
-.project--featured { margin-bottom: 16px; }
+.project--featured + .project--featured { margin-top: 16px; }
 @media (min-width: 960px) {
     .project--featured { display: grid; grid-template-columns: 1fr 1fr; }
     .project--featured .project__visual { border-bottom: 0; border-left: 1px solid var(--hairline); order: 2; }
+    .project--flip .project__visual { order: -1; border-left: 0; border-right: 1px solid var(--hairline); }
 }
+@media (min-width: 1100px) { .project--featured:not(.project--flip) { grid-template-columns: .95fr 1.05fr; } }
+
+/* Captura real dentro de una ventana de navegador. */
+.project__visual--shot { display: grid; align-content: center; padding: 24px; }
+@media (min-width: 720px) { .project__visual--shot { padding: 40px; } }
+.frame { background: var(--surface); border-radius: var(--radius); box-shadow: 0 0 0 1px var(--ring); overflow: hidden; }
+.frame__bar { display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; border-bottom: 1px solid var(--hairline); }
+.frame__bar i { width: 8px; height: 8px; border-radius: 50%; background: var(--hairline); }
+.frame__bar span { margin-left: 6px; font: 11px/1 var(--mono); color: var(--faint); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.frame img { width: 100%; }
 .project__visual--phones {
     display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-content: center;
     padding: 24px;
@@ -246,30 +257,6 @@ h1, h2, h3 { font-weight: 450; color: var(--text); }
 
 .grid-2 { display: grid; gap: 16px; }
 @media (min-width: 820px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
-
-/* Ventanas ilustrativas (mientras no haya captura real). */
-.mock {
-    margin: 24px; background: var(--surface); border-radius: var(--radius);
-    box-shadow: 0 0 0 1px var(--ring); overflow: hidden;
-}
-@media (min-width: 720px) { .mock { margin: 32px; } }
-.mock__bar { display: flex; align-items: center; gap: 6px; height: 32px; padding: 0 10px; border-bottom: 1px solid var(--hairline); }
-.mock__bar i { width: 8px; height: 8px; border-radius: 50%; background: var(--hairline); }
-.mock__bar span {
-    margin-left: 6px; font: 11px/1 var(--mono); color: var(--faint);
-    overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0;
-}
-.mock__pos { padding: 14px 16px; display: grid; gap: 12px; font: 400 11.5px/1.4 var(--mono); }
-.mock__rows { display: grid; gap: 8px; }
-.mock__rows p, .mock__total { display: flex; justify-content: space-between; gap: 12px; color: var(--body); }
-.mock__rows span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
-.mock__rows b, .mock__total b { font-weight: 500; color: var(--text); white-space: nowrap; }
-.mock__total { padding-top: 10px; border-top: 1px dashed var(--hairline); text-transform: uppercase; letter-spacing: .071em; }
-.mock__shop { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 14px 16px; }
-.mock__shop div { display: grid; gap: 4px; font: 400 11px/1.3 var(--mono); color: var(--body); min-width: 0; }
-.mock__shop i { display: block; aspect-ratio: 16 / 9; border-radius: 4px; background: var(--tone); box-shadow: inset 0 0 0 1px var(--hairline); margin-bottom: 4px; }
-.mock__shop span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.mock__shop b { font-weight: 500; color: var(--text); }
 
 /* Experiencia */
 .timeline { display: grid; }
