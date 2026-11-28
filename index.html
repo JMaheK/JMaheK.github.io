@@ -6,14 +6,16 @@
     <title>Jaime Mahe — Ingeniero en Software</title>
     <meta name="description" content="Portafolio de Jaime Mahe, Ingeniero en Software full-stack (.NET, React, TypeScript). Productos propios en producción: DigitalInvitation, MultiVentas POS y Alfabetizar es fácil.">
     <meta name="author" content="Jaime Mahe">
-    <meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#111413" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Jaime Mahe — Ingeniero en Software">
     <meta property="og:description" content="Full-stack .NET, React y TypeScript. Productos propios en producción.">
     <meta property="og:url" content="https://jmahek.github.io/">
     <link rel="canonical" href="https://jmahek.github.io/">
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/geist-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/css/styles.css">
     <script src="assets/js/main.js" defer></script>
 </head>
@@ -25,25 +27,29 @@
     <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5.5h18v13H3z"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></symbol>
-    <symbol id="i-pos" viewBox="0 0 24 24"><path d="M4 3h16v11H4zM8 21h8M12 14v7M7 7h4M7 10h7M15 7h2"/></symbol>
-    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 10.5h10.6L20.5 7H6.4"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></symbol>
 </svg>
 
 <a class="skip" href="#main"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
 
-<header class="topbar">
-    <div class="wrap topbar__inner">
-        <a class="brand" href="#top" aria-label="Jaime Mahe">JM</a>
-        <nav class="nav" aria-label="Secciones">
+<header class="nav">
+    <div class="wrap nav__inner">
+        <a class="nav__brand" href="#top">
+            <span class="mark" aria-hidden="true">JM</span>
+            <span>Jaime Mahe</span>
+        </a>
+        <nav class="nav__links" aria-label="Secciones">
             <a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
             <a href="#experiencia"><span lang="es">Experiencia</span><span lang="en">Experience</span></a>
             <a href="#habilidades"><span lang="es">Habilidades</span><span lang="en">Skills</span></a>
-            <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
         </nav>
-        <button class="lang" type="button" id="lang-toggle">
-            <span lang="es" aria-label="Switch to English">EN</span><span lang="en" aria-label="Cambiar a español">ES</span>
-        </button>
+        <div class="nav__actions">
+            <button class="btn btn--ghost btn--pill btn--sm" type="button" id="lang-toggle">
+                <span lang="es">EN</span><span lang="en">ES</span>
+            </button>
+            <a class="btn btn--solid btn--pill btn--sm" href="#contacto">
+                <span lang="es">Contacto</span><span lang="en">Contact</span>
+            </a>
+        </div>
     </div>
 </header>
 
@@ -51,148 +57,159 @@
 
     <!-- Inicio -->
     <section class="hero wrap" id="top">
-        <p class="eyebrow">
-            <span lang="es">Ingeniero en Software · Full-stack</span>
-            <span lang="en">Software Engineer · Full-stack</span>
-        </p>
-        <h1>Jaime Mahe</h1>
-        <p class="lead" lang="es">Construyo productos completos: desde la base de datos y la API hasta la interfaz y el despliegue en producción. Trabajo con .NET, React y TypeScript.</p>
-        <p class="lead" lang="en">I build complete products: from the database and the API to the interface and the production deployment. I work with .NET, React, and TypeScript.</p>
-        <p class="where">
-            <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
-            <span lang="es">Navojoa, Sonora, México · Disponible para trabajo remoto</span>
-            <span lang="en">Navojoa, Sonora, Mexico · Open to remote work</span>
-        </p>
-        <div class="actions">
-            <a class="btn btn--primary" href="#proyectos">
-                <span lang="es">Ver proyectos</span><span lang="en">See projects</span>
-            </a>
-            <!-- El PDF del CV va en cv/; cada idioma descarga el suyo. -->
-            <a class="btn" href="cv/CV-JaimeMahe-ES.pdf" download lang="es">
-                <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> Descargar CV
-            </a>
-            <a class="btn" href="cv/CV-JaimeMahe-EN.pdf" download lang="en">
-                <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> Download résumé
-            </a>
-            <a class="btn btn--icon" href="https://github.com/JMaheK" target="_blank" rel="noopener" aria-label="GitHub">
-                <svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>
-            </a>
-            <a class="btn btn--icon" href="https://www.linkedin.com/in/jaime-mahe-karam-0a3b19279/" target="_blank" rel="noopener" aria-label="LinkedIn">
-                <svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg>
-            </a>
+        <div class="hero__text">
+            <p class="eyebrow">
+                Jaime Mahe — <span lang="es">Ingeniero en Software</span><span lang="en">Software Engineer</span>
+            </p>
+            <h1 lang="es">Construyo productos completos, de la base de datos a producción.</h1>
+            <h1 lang="en">I build complete products, from the database to production.</h1>
+            <p class="hero__lead" lang="es">Desarrollador full-stack con .NET, React y TypeScript. Diseño la API, la interfaz y el despliegue, y tengo tres productos propios funcionando con clientes reales.</p>
+            <p class="hero__lead" lang="en">Full-stack developer working with .NET, React, and TypeScript. I design the API, the interface, and the deployment, and I run three of my own products with real customers.</p>
+            <div class="actions">
+                <a class="btn btn--solid" href="#proyectos">
+                    <span lang="es">Ver proyectos</span><span lang="en">See projects</span>
+                </a>
+                <!-- El PDF del CV va en cv/; cada idioma descarga el suyo. -->
+                <a class="btn btn--ghost" href="cv/CV-JaimeMahe-ES.pdf" download lang="es">
+                    <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> Descargar CV
+                </a>
+                <a class="btn btn--ghost" href="cv/CV-JaimeMahe-EN.pdf" download lang="en">
+                    <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> Download résumé
+                </a>
+                <a class="btn btn--ghost btn--icon" href="https://github.com/JMaheK" target="_blank" rel="noopener" aria-label="GitHub">
+                    <svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>
+                </a>
+                <a class="btn btn--ghost btn--icon" href="https://www.linkedin.com/in/jaime-mahe-karam-0a3b19279/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                </a>
+            </div>
         </div>
 
-        <dl class="facts">
-            <div><dt>3</dt><dd><span lang="es">productos propios en producción</span><span lang="en">own products in production</span></dd></div>
-            <div><dt>2+</dt><dd><span lang="es">años como desarrollador</span><span lang="en">years as a developer</span></dd></div>
-            <div><dt>Full-stack</dt><dd>.NET · React · TypeScript</dd></div>
-        </dl>
+        <!-- Terminal: resume quién soy y qué tengo en producción. -->
+        <div class="term" role="img" aria-label="Resumen: Jaime Mahe, full-stack; tres proyectos en línea.">
+            <div class="term__bar"><i></i><i></i><i></i><span>~/jaime-mahe</span></div>
+            <pre class="term__body"><span class="p">$</span> whoami
+jaime-mahe · full-stack · Navojoa, MX
+<span class="p">$</span> stack
+C#  ASP.NET Core  React  TypeScript  SQL Server
+<span class="p">$</span> ls <span lang="es">proyectos/</span><span lang="en">projects/</span>
+digitalinvitation  multiventas-pos  alfabetizar
+<span class="p">$</span> status --prod
+<span class="ok">✓</span> digitalinvitation.com.mx  <span lang="es">en línea</span><span lang="en">online</span>
+<span class="ok">✓</span> multiventaspos.com.mx     <span lang="es">en línea</span><span lang="en">online</span>
+<span class="ok">✓</span> alfabetizaresfacil.com    <span lang="es">en línea</span><span lang="en">online</span></pre>
+        </div>
+    </section>
+
+    <!-- Datos rápidos -->
+    <section class="strip wrap" aria-label="Resumen">
+        <ul>
+            <li><strong>3</strong> <span lang="es">productos en producción</span><span lang="en">products in production</span></li>
+            <li><strong>2+</strong> <span lang="es">años como desarrollador</span><span lang="en">years as a developer</span></li>
+            <li><strong>ITSON</strong> <span lang="es">Ing. en Software</span><span lang="en">B.S. Software Eng.</span></li>
+            <li><strong><span lang="es">Remoto</span><span lang="en">Remote</span></strong> <span lang="es">disponible</span><span lang="en">available</span></li>
+        </ul>
     </section>
 
     <!-- Proyectos -->
     <section class="section wrap" id="proyectos" aria-labelledby="h-projects">
-        <h2 id="h-projects"><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
-        <p class="section__intro" lang="es">Productos que diseñé, desarrollé y puse en producción por mi cuenta, fuera de mi trabajo.</p>
-        <p class="section__intro" lang="en">Products I designed, built, and shipped to production on my own, outside my day job.</p>
+        <header class="section__head">
+            <p class="eyebrow"><span lang="es">Proyectos</span><span lang="en">Projects</span></p>
+            <h2 id="h-projects" lang="es">Hechos por mi cuenta, en producción.</h2>
+            <h2 lang="en">Built on my own, running in production.</h2>
+            <p class="section__intro" lang="es">Productos que diseñé, desarrollé y publiqué fuera de mi trabajo, de punta a punta.</p>
+            <p class="section__intro" lang="en">Products I designed, built, and shipped outside my day job, end to end.</p>
+        </header>
 
         <!-- DigitalInvitation -->
-        <article class="project project--featured">
+        <article class="card project project--featured">
+            <div class="project__body">
+                <p class="eyebrow eyebrow--muted">
+                    <span lang="es">Plataforma web · Producto propio</span>
+                    <span lang="en">Web platform · Own product</span>
+                </p>
+                <h3>DigitalInvitation</h3>
+                <p lang="es">Invitaciones digitales para XV años, bodas y otros eventos. Cada invitación es una página propia que se comparte por WhatsApp, con fotos, música, cuenta regresiva, mapas y confirmación de asistencia.</p>
+                <p lang="en">Digital invitations for quinceañeras, weddings, and other events. Each invitation is its own web page shared over WhatsApp, with photos, music, a countdown, maps, and RSVP.</p>
+                <ul class="checks" lang="es">
+                    <li>Arquitectura en capas y API REST en ASP.NET Core 10 con EF Core y SQL Server.</li>
+                    <li>Panel administrativo: invitaciones, invitados, cotizaciones en PDF y códigos QR.</li>
+                    <li>Sistema de diseños intercambiables con su propio SDK en JavaScript.</li>
+                    <li>VPS Windows Server con IIS detrás de Cloudflare, archivos en R2 y respaldos diarios.</li>
+                    <li>ASP.NET Identity y Content Security Policy estricta.</li>
+                </ul>
+                <ul class="checks" lang="en">
+                    <li>Layered architecture and REST API on ASP.NET Core 10 with EF Core and SQL Server.</li>
+                    <li>Admin panel: invitations, guests, PDF quotes, and QR codes.</li>
+                    <li>Swappable design system with its own JavaScript SDK.</li>
+                    <li>Windows Server VPS with IIS behind Cloudflare, R2 file storage, and daily backups.</li>
+                    <li>ASP.NET Identity and a strict Content Security Policy.</li>
+                </ul>
+                <p class="stack">C# · ASP.NET Core 10 · EF Core · SQL Server · JavaScript · QuestPDF · Cloudflare R2 · IIS · xUnit</p>
+                <a class="more" href="https://digitalinvitation.com.mx/" target="_blank" rel="noopener">
+                    digitalinvitation.com.mx <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </a>
+            </div>
             <div class="project__visual project__visual--phones">
                 <img src="assets/img/di-xv-acuarela.webp" width="480" height="817" alt="Diseño XV Acuarela: portada con rosas de acuarela" loading="lazy">
                 <img src="assets/img/di-boda-jardin.webp" width="480" height="817" alt="Diseño Boda Jardín: sobre que se abre con un toque" loading="lazy">
                 <img src="assets/img/di-cumple-baraja.webp" width="480" height="817" alt="Diseño Cumple Baraja: cartas de tarot hechas en código" loading="lazy">
-                <img src="assets/img/di-xv-relieve.webp" width="480" height="817" alt="Diseño XV Relieve: sobre con sello metálico" loading="lazy">
-            </div>
-            <div class="project__body">
-                <p class="project__tag">
-                    <span lang="es">Plataforma web · Producto propio · En producción</span>
-                    <span lang="en">Web platform · Own product · In production</span>
-                </p>
-                <h3>DigitalInvitation</h3>
-                <p lang="es">Plataforma de invitaciones digitales para XV años, bodas y otros eventos. Cada invitación es una página propia que se comparte por WhatsApp, con fotos, música, cuenta regresiva, mapas y confirmación de asistencia.</p>
-                <p lang="en">Digital invitation platform for quinceañeras, weddings, and other events. Each invitation is its own web page shared over WhatsApp, with photos, music, a countdown, maps, and RSVP.</p>
-                <h4><span lang="es">Qué hice</span><span lang="en">What I did</span></h4>
-                <ul lang="es">
-                    <li>Arquitectura en capas y API REST en ASP.NET Core 10 con Entity Framework Core y SQL Server.</li>
-                    <li>Panel administrativo para crear invitaciones, gestionar invitados y generar cotizaciones en PDF y códigos QR.</li>
-                    <li>Sistema de diseños intercambiables con su propio SDK en JavaScript.</li>
-                    <li>Despliegue en VPS Windows Server con IIS detrás de Cloudflare, archivos en Cloudflare R2 y respaldos automáticos diarios.</li>
-                    <li>Seguridad: autenticación con ASP.NET Identity y Content Security Policy estricta.</li>
-                </ul>
-                <ul lang="en">
-                    <li>Layered architecture and REST API on ASP.NET Core 10 with Entity Framework Core and SQL Server.</li>
-                    <li>Admin panel to create invitations, manage guests, and generate PDF quotes and QR codes.</li>
-                    <li>Swappable design system with its own JavaScript SDK.</li>
-                    <li>Deployed on a Windows Server VPS with IIS behind Cloudflare, file storage on Cloudflare R2, and automated daily backups.</li>
-                    <li>Security: ASP.NET Identity authentication and a strict Content Security Policy.</li>
-                </ul>
-                <ul class="chips" aria-label="Tecnologías">
-                    <li>C#</li><li>ASP.NET Core 10</li><li>EF Core</li><li>SQL Server</li><li>JavaScript</li><li>QuestPDF</li><li>Cloudflare R2</li><li>IIS</li><li>xUnit</li>
-                </ul>
-                <a class="link" href="https://digitalinvitation.com.mx/" target="_blank" rel="noopener">
-                    digitalinvitation.com.mx <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
-                </a>
             </div>
         </article>
 
-        <div class="project-grid">
+        <div class="grid-2">
             <!-- MultiVentas POS. Para usar una captura real: assets/img/multiventas.webp en lugar del bloque .mock -->
-            <article class="project">
+            <article class="card project">
                 <div class="project__visual">
-                    <div class="mock mock--pos" aria-hidden="true">
+                    <div class="mock" aria-hidden="true">
                         <div class="mock__bar"><i></i><i></i><i></i><span>multiventaspos.com.mx</span></div>
-                        <div class="mock__body">
-                            <svg class="mock__icon"><use href="#i-pos"/></svg>
-                            <strong>MultiVentas POS</strong>
+                        <div class="mock__pos">
+                            <div class="mock__rows">
+                                <p><span>SKU-0142 · Refresco 600 ml</span><b>2 × $18.00</b></p>
+                                <p><span>SKU-0388 · Pan dulce</span><b>4 × $9.50</b></p>
+                                <p><span>SKU-0910 · Café molido 250 g</span><b>1 × $64.00</b></p>
+                            </div>
+                            <div class="mock__total"><span>Total</span><b>$138.00</b></div>
                         </div>
                     </div>
                 </div>
                 <div class="project__body">
-                    <p class="project__tag">
+                    <p class="eyebrow eyebrow--muted">
                         <span lang="es">Sistema web · Producto propio</span>
                         <span lang="en">Web system · Own product</span>
                     </p>
                     <h3>MultiVentas POS</h3>
-                    <p lang="es">Sistema de punto de venta para negocios: ventas, inventario en tiempo real, reportes y analítica, y usuarios con roles y permisos diferenciados.</p>
-                    <p lang="en">Point-of-sale system for businesses: sales, real-time inventory, reports and analytics, and users with role-based permissions.</p>
-                    <h4><span lang="es">Qué hice</span><span lang="en">What I did</span></h4>
-                    <p lang="es">Diseño y desarrollo completo del producto (frontend, backend y base de datos), pensado para comercializarse.</p>
-                    <p lang="en">Full design and development of the product (frontend, backend, and database), built for commercial release.</p>
-                    <ul class="chips" aria-label="Tecnologías">
-                        <li>React</li><li>TypeScript</li><li>ASP.NET Core</li><li>SQL Server</li>
-                    </ul>
-                    <a class="link" href="https://multiventaspos.com.mx/" target="_blank" rel="noopener">
+                    <p lang="es">Punto de venta para negocios: ventas, inventario en tiempo real, reportes y analítica, y usuarios con roles y permisos diferenciados. Diseño y desarrollo completo, pensado para comercializarse.</p>
+                    <p lang="en">Point of sale for businesses: sales, real-time inventory, reports and analytics, and users with role-based permissions. Designed and built end to end for commercial release.</p>
+                    <p class="stack">React · TypeScript · ASP.NET Core · SQL Server</p>
+                    <a class="more" href="https://multiventaspos.com.mx/" target="_blank" rel="noopener">
                         multiventaspos.com.mx <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
                     </a>
                 </div>
             </article>
 
             <!-- Alfabetizar es fácil. Para usar una captura real: assets/img/alfabetizar.webp en lugar del bloque .mock -->
-            <article class="project">
+            <article class="card project">
                 <div class="project__visual">
-                    <div class="mock mock--shop" aria-hidden="true">
+                    <div class="mock" aria-hidden="true">
                         <div class="mock__bar"><i></i><i></i><i></i><span>alfabetizaresfacil.com</span></div>
-                        <div class="mock__body">
-                            <svg class="mock__icon"><use href="#i-cart"/></svg>
-                            <strong>Alfabetizar es fácil</strong>
+                        <div class="mock__shop">
+                            <div><i></i><span>Abecedario</span><b>$120</b></div>
+                            <div><i></i><span>Sílabas</span><b>$95</b></div>
+                            <div><i></i><span>Lecturas</span><b>$150</b></div>
                         </div>
                     </div>
                 </div>
                 <div class="project__body">
-                    <p class="project__tag">
-                        <span lang="es">E-commerce · Freelance · En producción</span>
-                        <span lang="en">E-commerce · Freelance · In production</span>
+                    <p class="eyebrow eyebrow--muted">
+                        <span lang="es">E-commerce · Freelance</span>
+                        <span lang="en">E-commerce · Freelance</span>
                     </p>
                     <h3>Alfabetizar es fácil</h3>
-                    <p lang="es">Tienda en línea de material didáctico para maestras de preescolar, hecha para una clienta que se dedica a vender ese material.</p>
-                    <p lang="en">Online store selling teaching materials to preschool teachers, built for a client who runs that business.</p>
-                    <h4><span lang="es">Qué hice</span><span lang="en">What I did</span></h4>
-                    <p lang="es">Configuré toda la tienda en Shopify y personalicé el tema con vistas propias en Liquid, HTML, CSS y JavaScript.</p>
-                    <p lang="en">Set up the entire Shopify store and customized the theme with my own Liquid, HTML, CSS, and JavaScript views.</p>
-                    <ul class="chips" aria-label="Tecnologías">
-                        <li>Shopify</li><li>Liquid</li><li>HTML</li><li>CSS</li><li>JavaScript</li>
-                    </ul>
-                    <a class="link" href="https://alfabetizaresfacil.com/" target="_blank" rel="noopener">
+                    <p lang="es">Tienda en línea de material didáctico para maestras de preescolar, para una clienta real. Configuré toda la tienda en Shopify y personalicé el tema con vistas propias en Liquid, HTML, CSS y JavaScript.</p>
+                    <p lang="en">Online store selling teaching materials to preschool teachers, for a real client. I set up the entire Shopify store and customized the theme with my own Liquid, HTML, CSS, and JavaScript views.</p>
+                    <p class="stack">Shopify · Liquid · HTML · CSS · JavaScript</p>
+                    <a class="more" href="https://alfabetizaresfacil.com/" target="_blank" rel="noopener">
                         alfabetizaresfacil.com <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
                     </a>
                 </div>
@@ -202,111 +219,138 @@
 
     <!-- Experiencia -->
     <section class="section wrap" id="experiencia" aria-labelledby="h-exp">
-        <h2 id="h-exp"><span lang="es">Experiencia</span><span lang="en">Experience</span></h2>
-        <article class="job">
-            <div class="job__head">
-                <div>
-                    <h3>Mapco Materiales</h3>
-                    <p class="job__role">Software Developer</p>
-                </div>
-                <p class="job__when">
-                    <span lang="es">Ago 2024 – Presente · Navojoa, Sonora</span>
-                    <span lang="en">Aug 2024 – Present · Navojoa, Sonora</span>
+        <header class="section__head">
+            <p class="eyebrow"><span lang="es">Experiencia</span><span lang="en">Experience</span></p>
+            <h2 id="h-exp">Mapco Materiales</h2>
+        </header>
+
+        <div class="timeline">
+            <div class="timeline__item">
+                <p class="timeline__when">
+                    <span lang="es">Ago 2024 — Hoy</span><span lang="en">Aug 2024 — Now</span>
                 </p>
+                <div class="timeline__body">
+                    <h3>Software Developer</h3>
+                    <p class="muted">Navojoa, Sonora</p>
+                    <ul class="dash" lang="es">
+                        <li>Desarrollo y mantenimiento de aplicaciones web internas con ASP.NET Core y C#.</li>
+                        <li>Diseño y consumo de APIs REST para procesos de negocio.</li>
+                        <li>Consultas, procedimientos almacenados e integraciones en SQL Server.</li>
+                        <li>Mejora de módulos existentes: corrección de errores y nuevas funcionalidades.</li>
+                    </ul>
+                    <ul class="dash" lang="en">
+                        <li>Developed and maintained internal web applications with ASP.NET Core and C#.</li>
+                        <li>Designed and consumed REST APIs for business processes.</li>
+                        <li>Wrote SQL Server queries, stored procedures, and integrations.</li>
+                        <li>Improved existing modules by fixing bugs and shipping new features.</li>
+                    </ul>
+                </div>
             </div>
-            <ul lang="es">
-                <li>Desarrollo y mantenimiento de aplicaciones web internas con ASP.NET Core y C#.</li>
-                <li>Diseño y consumo de APIs REST para procesos de negocio.</li>
-                <li>Consultas, procedimientos almacenados e integraciones en SQL Server.</li>
-                <li>Mejora de módulos web existentes: corrección de errores y nuevas funcionalidades.</li>
-            </ul>
-            <ul lang="en">
-                <li>Developed and maintained internal web applications with ASP.NET Core and C#.</li>
-                <li>Designed and consumed REST APIs for business processes.</li>
-                <li>Wrote SQL Server queries, stored procedures, and database integrations.</li>
-                <li>Improved existing web modules by fixing bugs and shipping new features.</li>
-            </ul>
-            <div class="job__sub">
-                <h4>Mapco Contigo — <span lang="es">app móvil para clientes</span><span lang="en">customer mobile app</span></h4>
-                <ul lang="es">
-                    <li>App para descargar facturas, dar seguimiento a pedidos y gestionar el programa de lealtad.</li>
-                    <li>APIs REST para autenticación, consulta de datos y lógica de negocio.</li>
-                    <li>Diseño de la interfaz y la experiencia de usuario desde cero.</li>
-                    <li>Contribuyó a aumentar la participación de los clientes y la adopción del programa de lealtad.</li>
-                </ul>
-                <ul lang="en">
-                    <li>App to download invoices, track orders, and manage the loyalty program.</li>
-                    <li>REST APIs for authentication, data retrieval, and business logic.</li>
-                    <li>Designed the UI and user experience from scratch.</li>
-                    <li>Helped increase customer engagement and loyalty program adoption.</li>
-                </ul>
-                <ul class="chips" aria-label="Tecnologías">
-                    <li>.NET MAUI</li><li>XAML</li><li>ASP.NET Core</li><li>SQL Server</li><li>REST APIs</li>
-                </ul>
+            <div class="timeline__item">
+                <p class="timeline__when">
+                    <span lang="es">App móvil</span><span lang="en">Mobile app</span>
+                </p>
+                <div class="timeline__body">
+                    <h3>Mapco Contigo</h3>
+                    <p class="muted" lang="es">App para clientes · .NET MAUI · XAML · ASP.NET Core · SQL Server</p>
+                    <p class="muted" lang="en">Customer app · .NET MAUI · XAML · ASP.NET Core · SQL Server</p>
+                    <ul class="dash" lang="es">
+                        <li>Descarga de facturas, seguimiento de pedidos y programa de lealtad.</li>
+                        <li>APIs REST para autenticación, consulta de datos y lógica de negocio.</li>
+                        <li>Diseño de la interfaz y la experiencia de usuario desde cero.</li>
+                        <li>Contribuyó a aumentar la participación de los clientes y la adopción del programa de lealtad.</li>
+                    </ul>
+                    <ul class="dash" lang="en">
+                        <li>Invoice downloads, order tracking, and the loyalty program.</li>
+                        <li>REST APIs for authentication, data retrieval, and business logic.</li>
+                        <li>Designed the UI and user experience from scratch.</li>
+                        <li>Helped increase customer engagement and loyalty program adoption.</li>
+                    </ul>
+                </div>
             </div>
-        </article>
+        </div>
     </section>
 
     <!-- Habilidades -->
     <section class="section wrap" id="habilidades" aria-labelledby="h-skills">
-        <h2 id="h-skills"><span lang="es">Habilidades</span><span lang="en">Skills</span></h2>
+        <header class="section__head">
+            <p class="eyebrow"><span lang="es">Habilidades</span><span lang="en">Skills</span></p>
+            <h2 id="h-skills" lang="es">Con qué trabajo.</h2>
+            <h2 lang="en">What I work with.</h2>
+        </header>
+
         <div class="skills">
-            <div>
-                <h3>Backend</h3>
-                <ul class="chips"><li>C#</li><li>ASP.NET Core</li><li>Entity Framework Core</li><li>REST APIs</li><li>ASP.NET Identity</li><li>xUnit</li></ul>
+            <div class="card skill">
+                <p class="eyebrow eyebrow--muted">Backend</p>
+                <p>C#, ASP.NET Core, Entity Framework Core, REST APIs, ASP.NET Identity, xUnit</p>
             </div>
-            <div>
-                <h3>Frontend</h3>
-                <ul class="chips"><li>React</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Liquid</li></ul>
+            <div class="card skill">
+                <p class="eyebrow eyebrow--muted">Frontend</p>
+                <p>React, TypeScript, JavaScript, HTML, CSS, Liquid</p>
             </div>
-            <div>
-                <h3><span lang="es">Móvil</span><span lang="en">Mobile</span></h3>
-                <ul class="chips"><li>.NET MAUI</li><li>XAML</li></ul>
+            <div class="card skill">
+                <p class="eyebrow eyebrow--muted"><span lang="es">Móvil</span><span lang="en">Mobile</span></p>
+                <p>.NET MAUI, XAML</p>
             </div>
-            <div>
-                <h3><span lang="es">Datos</span><span lang="en">Data</span></h3>
-                <ul class="chips"><li>SQL Server</li><li><span lang="es">Procedimientos almacenados</span><span lang="en">Stored procedures</span></li></ul>
+            <div class="card skill">
+                <p class="eyebrow eyebrow--muted"><span lang="es">Datos</span><span lang="en">Data</span></p>
+                <p lang="es">SQL Server, procedimientos almacenados, migraciones con EF Core</p>
+                <p lang="en">SQL Server, stored procedures, EF Core migrations</p>
             </div>
-            <div>
-                <h3><span lang="es">Infraestructura</span><span lang="en">Infrastructure</span></h3>
-                <ul class="chips"><li>Windows Server</li><li>IIS</li><li>Cloudflare</li><li>Shopify</li></ul>
+            <div class="card skill">
+                <p class="eyebrow eyebrow--muted"><span lang="es">Infraestructura</span><span lang="en">Infrastructure</span></p>
+                <p>Windows Server, IIS, Cloudflare (DNS, CDN, R2), Shopify</p>
             </div>
-            <div>
-                <h3><span lang="es">Forma de trabajo</span><span lang="en">Ways of working</span></h3>
-                <ul class="chips"><li>Git / GitHub</li><li>Scrum</li><li>UI/UX</li><li><span lang="es">Trabajo remoto</span><span lang="en">Remote work</span></li></ul>
+            <div class="card skill">
+                <p class="eyebrow eyebrow--muted"><span lang="es">Forma de trabajo</span><span lang="en">Ways of working</span></p>
+                <p lang="es">Git/GitHub, Scrum, UI/UX, trabajo remoto y comunicación asíncrona</p>
+                <p lang="en">Git/GitHub, Scrum, UI/UX, remote work and async communication</p>
             </div>
         </div>
 
-        <div class="aside-grid">
-            <div class="card">
-                <h3><span lang="es">Formación</span><span lang="en">Education</span></h3>
-                <p><strong><span lang="es">Ingeniería en Software</span><span lang="en">B.S. in Software Engineering</span></strong></p>
-                <p class="muted">Instituto Tecnológico de Sonora (ITSON) · 2021 – 2025</p>
+        <div class="grid-2 facts">
+            <div class="card skill">
+                <p class="eyebrow eyebrow--muted"><span lang="es">Formación</span><span lang="en">Education</span></p>
+                <p><span lang="es">Ingeniería en Software</span><span lang="en">B.S. in Software Engineering</span></p>
+                <p class="muted">Instituto Tecnológico de Sonora (ITSON) · 2021 — 2025</p>
             </div>
-            <div class="card">
-                <h3><span lang="es">Idiomas</span><span lang="en">Languages</span></h3>
-                <p lang="es">Español: nativo<br>Inglés: B1 (intermedio)</p>
-                <p lang="en">Spanish: native<br>English: B1 (intermediate)</p>
+            <div class="card skill">
+                <p class="eyebrow eyebrow--muted"><span lang="es">Idiomas</span><span lang="en">Languages</span></p>
+                <p lang="es">Español nativo · Inglés B1 (intermedio)</p>
+                <p lang="en">Spanish (native) · English B1 (intermediate)</p>
             </div>
         </div>
     </section>
 
     <!-- Contacto -->
-    <section class="section wrap contact" id="contacto" aria-labelledby="h-contact">
-        <h2 id="h-contact"><span lang="es">Contacto</span><span lang="en">Contact</span></h2>
-        <p class="section__intro" lang="es">¿Buscas a alguien para tu equipo? Escríbeme.</p>
-        <p class="section__intro" lang="en">Looking for someone to join your team? Get in touch.</p>
-        <ul class="contact__list">
-            <li><a href="mailto:jaimemk42@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg> jaimemk42@gmail.com</a></li>
-            <li><a href="https://www.linkedin.com/in/jaime-mahe-karam-0a3b19279/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a></li>
-            <li><a href="https://github.com/JMaheK" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg> github.com/JMaheK</a></li>
-        </ul>
+    <section class="section wrap" id="contacto" aria-labelledby="h-contact">
+        <div class="cta">
+            <div>
+                <p class="eyebrow eyebrow--inv"><span lang="es">Contacto</span><span lang="en">Contact</span></p>
+                <h2 id="h-contact" lang="es">¿Buscas a alguien para tu equipo?</h2>
+                <h2 lang="en">Looking for someone to join your team?</h2>
+                <p lang="es">Escríbeme y platicamos.</p>
+                <p lang="en">Drop me a line and let's talk.</p>
+            </div>
+            <div class="cta__links">
+                <a class="btn btn--inv" href="mailto:jaimemk42@gmail.com">
+                    <svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg> jaimemk42@gmail.com
+                </a>
+                <a class="btn btn--inv-ghost" href="https://www.linkedin.com/in/jaime-mahe-karam-0a3b19279/" target="_blank" rel="noopener">
+                    <svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn
+                </a>
+                <a class="btn btn--inv-ghost" href="https://github.com/JMaheK" target="_blank" rel="noopener">
+                    <svg class="ic" aria-hidden="true"><use href="#i-github"/></svg> GitHub
+                </a>
+            </div>
+        </div>
     </section>
 
 </main>
 
 <footer class="footer wrap">
     <p>© <span id="year">2026</span> Jaime Mahe</p>
+    <p>Navojoa, Sonora, MX</p>
 </footer>
 
 </body>
