@@ -104,7 +104,7 @@ multiventas-pos  digitalinvitation  alfabetizar
     <!-- Datos rápidos -->
     <section class="strip wrap" aria-label="Resumen">
         <ul>
-            <li><strong>3</strong> <span lang="es">productos en producción</span><span lang="en">products in production</span></li>
+            <li><strong>3</strong> <span lang="es">productos propios en producción</span><span lang="en">own products in production</span></li>
             <li><strong>2+</strong> <span lang="es">años como desarrollador</span><span lang="en">years as a developer</span></li>
             <li><strong>450+</strong> <span lang="es">pruebas automatizadas</span><span lang="en">automated tests</span></li>
             <li><strong><span lang="es">Remoto</span><span lang="en">Remote</span></strong> <span lang="es">disponible</span><span lang="en">available</span></li>
@@ -233,49 +233,94 @@ multiventas-pos  digitalinvitation  alfabetizar
         <header class="section__head">
             <p class="eyebrow"><span lang="es">Experiencia</span><span lang="en">Experience</span></p>
             <h2 id="h-exp">Mapco Materiales</h2>
+            <p class="section__intro" lang="es">Software Developer en una distribuidora de materiales de construcción · Navojoa, Sonora · Ago 2024 — Hoy.</p>
+            <p class="section__intro" lang="en">Software Developer at a construction-materials distributor · Navojoa, Sonora · Aug 2024 — Present.</p>
         </header>
 
         <div class="timeline">
             <div class="timeline__item">
                 <p class="timeline__when">
-                    <span lang="es">Ago 2024 — Hoy</span><span lang="en">Aug 2024 — Now</span>
+                    <span lang="es">App móvil · Android e iOS</span><span lang="en">Mobile app · Android and iOS</span>
                 </p>
                 <div class="timeline__body">
-                    <h3>Software Developer</h3>
-                    <p class="muted">Navojoa, Sonora</p>
+                    <h3>Mapco Contigo</h3>
+                    <p class="muted">.NET 10 · .NET MAUI · MVVM · ASP.NET Core · JWT</p>
+                    <p lang="es">App para clientes: monedero de lealtad, facturas, rastreo de pedidos, estado de cuenta de crédito y promociones. 28 pantallas y un API que reúne 5 servicios internos en un solo contrato.</p>
+                    <p lang="en">Customer app: loyalty wallet, invoices, order tracking, credit statements, and promotions. 28 screens and an API that unifies 5 internal services behind one contract.</p>
                     <ul class="dash" lang="es">
-                        <li>Desarrollo y mantenimiento de aplicaciones web internas con ASP.NET Core y C#.</li>
-                        <li>Diseño y consumo de APIs REST para procesos de negocio.</li>
-                        <li>Consultas, procedimientos almacenados e integraciones en SQL Server.</li>
-                        <li>Mejora de módulos existentes: corrección de errores y nuevas funcionalidades.</li>
+                        <li>Navegación tipada propia y clases base que centralizan errores y carga en 28 ViewModels.</li>
+                        <li>Manejo único de sesión expirada: un solo handler en lugar de repetirlo en cada llamada.</li>
+                        <li>Autor del 77 % de los commits (141 de 182): casi toda la app y la capa de negocio del API.</li>
                     </ul>
                     <ul class="dash" lang="en">
-                        <li>Developed and maintained internal web applications with ASP.NET Core and C#.</li>
-                        <li>Designed and consumed REST APIs for business processes.</li>
-                        <li>Wrote SQL Server queries, stored procedures, and integrations.</li>
-                        <li>Improved existing modules by fixing bugs and shipping new features.</li>
+                        <li>Custom typed navigation and base classes centralizing errors and loading state across 28 ViewModels.</li>
+                        <li>Single expired-session handler instead of repeating that logic on every call.</li>
+                        <li>Author of 77% of commits (141 of 182): most of the app and the API business layer.</li>
                     </ul>
                 </div>
             </div>
             <div class="timeline__item">
                 <p class="timeline__when">
-                    <span lang="es">App móvil</span><span lang="en">Mobile app</span>
+                    <span lang="es">App móvil · API</span><span lang="en">Mobile app · API</span>
                 </p>
                 <div class="timeline__body">
-                    <h3>Mapco Contigo</h3>
-                    <p class="muted" lang="es">App para clientes · .NET MAUI · XAML · ASP.NET Core · SQL Server</p>
-                    <p class="muted" lang="en">Customer app · .NET MAUI · XAML · ASP.NET Core · SQL Server</p>
+                    <h3>EscanerInventario</h3>
+                    <p class="muted">.NET MAUI · SQLite · ML Kit · ASP.NET Core · EF Core · SQL Server</p>
+                    <p lang="es">App de conteo físico de inventario para auditores y personal de almacén de las sucursales, con API propia sobre la base del ERP.</p>
+                    <p lang="en">Physical inventory counting app for branch auditors and warehouse staff, with its own API on top of the ERP database.</p>
                     <ul class="dash" lang="es">
-                        <li>Descarga de facturas, seguimiento de pedidos y programa de lealtad.</li>
-                        <li>APIs REST para autenticación, consulta de datos y lógica de negocio.</li>
-                        <li>Diseño de la interfaz y la experiencia de usuario desde cero.</li>
-                        <li>Contribuyó a aumentar la participación de los clientes y la adopción del programa de lealtad.</li>
+                        <li>Modo sin conexión: descarga la cédula, cuenta en local con SQLite y sincroniza después.</li>
+                        <li>Escáner Zebra y cámara del teléfono con el mismo flujo de procesamiento y normalización de códigos UPC-A y EAN-13.</li>
+                        <li>Autor del 89 % de los commits (90 de 101): casi toda la app y la API.</li>
                     </ul>
                     <ul class="dash" lang="en">
-                        <li>Invoice downloads, order tracking, and the loyalty program.</li>
-                        <li>REST APIs for authentication, data retrieval, and business logic.</li>
-                        <li>Designed the UI and user experience from scratch.</li>
-                        <li>Helped increase customer engagement and loyalty program adoption.</li>
+                        <li>Offline mode: downloads the count sheet, counts locally with SQLite, and syncs later.</li>
+                        <li>Zebra scanner and phone camera share one processing flow, with UPC-A and EAN-13 normalization.</li>
+                        <li>Author of 89% of commits (90 of 101): most of the app and the API.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline__item">
+                <p class="timeline__when">
+                    <span lang="es">API · Contabilidad</span><span lang="en">API · Accounting</span>
+                </p>
+                <div class="timeline__body">
+                    <h3>ContabilidadAPI</h3>
+                    <p class="muted">ASP.NET Core · .NET 10 · EF Core · Dapper · SQL Server · ClosedXML</p>
+                    <p lang="es">API que concilia cada mes las 16 cuentas bancarias de la empresa contra su contabilidad y reemplaza el libro de Excel que se llenaba a mano. La usa el área de contabilidad, con roles para formular y para autorizar.</p>
+                    <p lang="en">API that reconciles the company's 16 bank accounts against its books every month, replacing a hand-filled Excel workbook. Used by the accounting team, with separate roles to prepare and to approve.</p>
+                    <ul class="dash" lang="es">
+                        <li>Motor de cruce automático con 20 reglas (1:1, N:1, comisiones, traspasos, cheques) y búsqueda de combinaciones que suman exacto. Calibrado con meses reales: lo que queda a mano bajó cerca de 50 % en las cuentas con más movimiento.</li>
+                        <li>Lectura de estados de cuenta de 8 bancos, que reconoce el formato por sus encabezados.</li>
+                        <li>Ciclo de cierre con roles y bitácora, y reporte en Excel idéntico al papel de trabajo del contador.</li>
+                        <li>33 endpoints, 12 tablas y unas 15,600 líneas de C#. Autor del 87 % de los commits.</li>
+                    </ul>
+                    <ul class="dash" lang="en">
+                        <li>Automatic matching engine with 20 rules (1:1, N:1, fees, transfers, checks) and exact-sum subset search. Calibrated on real months: manual work dropped by about 50% on the busiest accounts.</li>
+                        <li>Statement parsing for 8 banks, detecting each format from its headers.</li>
+                        <li>Close cycle with roles and audit log, and an Excel report identical to the accountant's worksheet.</li>
+                        <li>33 endpoints, 12 tables, and about 15,600 lines of C#. Author of 87% of commits.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline__item">
+                <p class="timeline__when">
+                    <span lang="es">Aplicaciones internas</span><span lang="en">Internal applications</span>
+                </p>
+                <div class="timeline__body">
+                    <h3 lang="es">Desarrollo y mantenimiento</h3>
+                    <h3 lang="en">Development and maintenance</h3>
+                    <ul class="dash" lang="es">
+                        <li>Aplicaciones web internas con ASP.NET Core y C#.</li>
+                        <li>APIs REST para procesos de negocio.</li>
+                        <li>Consultas, procedimientos almacenados e integraciones en SQL Server.</li>
+                        <li>Mejora de módulos existentes: corrección de errores y nuevas funcionalidades.</li>
+                    </ul>
+                    <ul class="dash" lang="en">
+                        <li>Internal web applications with ASP.NET Core and C#.</li>
+                        <li>REST APIs for business processes.</li>
+                        <li>SQL Server queries, stored procedures, and integrations.</li>
+                        <li>Improved existing modules by fixing bugs and shipping new features.</li>
                     </ul>
                 </div>
             </div>
@@ -293,7 +338,7 @@ multiventas-pos  digitalinvitation  alfabetizar
         <div class="skills">
             <div class="card skill">
                 <p class="eyebrow eyebrow--muted">Backend</p>
-                <p>C#, .NET 10, ASP.NET Core, Entity Framework Core, REST APIs, ASP.NET Identity, JWT</p>
+                <p>C#, .NET 10, ASP.NET Core, Entity Framework Core, Dapper, REST APIs, ASP.NET Identity, JWT</p>
             </div>
             <div class="card skill">
                 <p class="eyebrow eyebrow--muted">Frontend</p>
@@ -316,8 +361,8 @@ multiventas-pos  digitalinvitation  alfabetizar
             </div>
             <div class="card skill">
                 <p class="eyebrow eyebrow--muted"><span lang="es">Móvil y equipo</span><span lang="en">Mobile and teamwork</span></p>
-                <p lang="es">.NET MAUI y XAML (móvil), Git/GitHub, Scrum, UI/UX, trabajo remoto</p>
-                <p lang="en">.NET MAUI and XAML (mobile), Git/GitHub, Scrum, UI/UX, remote work</p>
+                <p lang="es">.NET MAUI (Android e iOS), SQLite, Git/GitHub, Scrum, UI/UX, trabajo remoto</p>
+                <p lang="en">.NET MAUI (Android and iOS), SQLite, Git/GitHub, Scrum, UI/UX, remote work</p>
             </div>
         </div>
 
