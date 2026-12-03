@@ -295,3 +295,41 @@ h1, h2, h3 { font-weight: 450; color: var(--text); }
     padding-top: 64px; padding-bottom: 40px;
     font: 400 12px/1.5 var(--mono); letter-spacing: .04em; color: var(--faint);
 }
+
+/* Habilidades con logos: siluetas de un solo color (máscara) tomadas de
+   Simple Icons (CC0) y Devicon (MIT); ver assets/img/tech/LICENSE-*. */
+.techs { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.tile {
+    width: 40px; height: 40px; display: grid; place-items: center;
+    border-radius: var(--radius); box-shadow: var(--card-ring); color: var(--muted);
+    transition: color .15s;
+}
+.tile:hover { color: var(--text); }
+.tech {
+    display: block; width: 22px; height: 22px; background: currentColor;
+    -webkit-mask: var(--src) center / contain no-repeat; mask: var(--src) center / contain no-repeat;
+}
+.tag {
+    display: inline-block; padding: 0 10px; height: 40px; line-height: 40px; border-radius: var(--radius);
+    box-shadow: var(--card-ring); font: 400 12px/40px var(--mono); color: var(--body); white-space: nowrap;
+}
+.i-csharp { --src: url("../img/tech/csharp.svg"); }
+.i-dotnet { --src: url("../img/tech/dotnet.svg"); }
+.i-react { --src: url("../img/tech/react.svg"); }
+.i-typescript { --src: url("../img/tech/typescript.svg"); }
+.i-javascript { --src: url("../img/tech/javascript.svg"); }
+.i-html5 { --src: url("../img/tech/html5.svg"); }
+.i-css3 { --src: url("../img/tech/css3.svg"); }
+.i-vite { --src: url("../img/tech/vite.svg"); }
+.i-sqlite { --src: url("../img/tech/sqlite.svg"); }
+.i-git { --src: url("../img/tech/git.svg"); }
+.i-github { --src: url("../img/tech/github.svg"); }
+.i-githubactions { --src: url("../img/tech/githubactions.svg"); }
+.i-cloudflare { --src: url("../img/tech/cloudflare.svg"); }
+.i-shopify { --src: url("../img/tech/shopify.svg"); }
+.i-postman { --src: url("../img/tech/postman.svg"); }
+.i-jwt { --src: url("../img/tech/jwt.svg"); }
+.i-sqlserver { --src: url("../img/tech/sqlserver.svg"); }
+.i-powershell { --src: url("../img/tech/powershell.svg"); }
+.i-visualstudio { --src: url("../img/tech/visualstudio.svg"); }
+.i-windows { --src: url("../img/tech/windows.svg"); }
